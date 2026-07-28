@@ -1,0 +1,1 @@
+iqtree -s "/storage/data3/mlc/gag_trimed.fasta" -m MFP -T AUTO -B 1000
